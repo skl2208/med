@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+<meta charset="utf-8">
+<meta lang="TH">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>กองอายุรกรรม โรงพยาบาลภูมิพลอดุลยเดช กรมแพทย์ทหารอากาศ</title>
+
+<head>
+    <link rel="icon" type="image/png" href="images/logo_MED.png" />
+    <link rel="stylesheet" type="text/css" href="bootstrap-5.1.0-dist/css/bootstrap.min.css">
+    <link rel="stylesheet" type="text/css" href="css/color.css" title="default">
+    <link rel="alternate stylesheet" type="text/css" href="css/blind.css" title="blind_yellow">
+    <link rel="stylesheet" type="text/css" href="css/normal.css">
+    <script type="text/javascript" src="jquery-3.6.0/jquery-3.6.0.min.js"></script>
+    <script type="text/javascript" src="bootstrap-5.1.0-dist/js/bootstrap.min.js"></script>
+    <script type="text/javascript" src="js/util.js"></script>
+    <script type="text/javascript" src="js/index.js"></script>
+    <script>
+        function adjustImageDimension(imgObj) {
+
+            //====== This function need Bootstrap 4.0+ =========
+
+            const x = imgObj.clientWidth;
+            const y = imgObj.clientHeight;
+
+            if (x >= y) {
+                //========= landscape ==========
+                imgObj.classList.add("landscape");
+                imgObj.classList.remove("portrait");
+                imgObj.parentElement.classList.add("text-start");
+                if (x / y > 2) {
+                    imgObj.style.width = "100%";
+                    imgObj.style.height = "auto";
+
+                    imgObj.parentElement.classList.add("d-flex");
+                    imgObj.parentElement.style.alignItems = "center";
+                    imgObj.parentElement.style.backgroundColor = "#999";
+                }
+            } else {
+                imgObj.classList.add("portrait");
+                imgObj.classList.remove("landscape");
+                imgObj.parentElement.classList.add("text-center");
+                imgObj.parentElement.style.backgroundColor = "#999";
+            }
+        }
+    </script>
+    <style>
+        .landscape {
+            height: 100%;
+        }
+
+        .portrait {
+            height: 100%;
+            width: auto;
+        }
+    </style>
+</head>
+
+<body>
+    <div style="width:300px;height:200px;border:1px solid red;display: block;overflow: hidden;">
+        <img src="images/default_conference.png" onload="javascript:adjustImageDimension(this);">
+    </div><br>
+    <div style="width:300px;height:200px;border:1px solid red;display: block;overflow: hidden;">
+        <img src="images/logo1.png" onload="javascript:adjustImageDimension(this);">
+    </div><br>
+    <div style="width:300px;height:200px;border:1px solid red;display: block;overflow: hidden;">
+        <img src="images/ad1.png" onload="javascript:adjustImageDimension(this);">
+    </div>
+</body>
+
+</html>

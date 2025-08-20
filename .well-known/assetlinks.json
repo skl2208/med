@@ -1,0 +1,11 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "th.co.ncsa.ncert",
+      "sha256_cert_fingerprints":
+        ["B4:8B:7E:83:95:C5:54:A2:E0:4D:D0:48:54:7B:64:27:C5:8D:BF:B0:3B:CC:34:96:0F:1E:1B:91:2A:AC:5F:C4"]
+    }
+  }
+]
