@@ -79,7 +79,7 @@ if ($search != "") {
                                 $fullURL = $baseHTTP . $baseURL . "researchdetail.php?id=" . $rowData["id"];
                             }
 
-                            echo "<li><a href=\"".$fullURL . $rowData["id"] . "\" target=\"_blank\" title=\"\">";
+                            echo "<li><a href=\"".$fullURL .  "\" target=\"_blank\" title=\"\">";
                             echo "<h5>$headline {$rowData["topic"]}</h5>";
 
                             echo "<p>$fullURL</p></a>";

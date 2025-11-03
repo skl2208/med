@@ -1,96 +1,81 @@
 :root {
-  --bgbody: #c6d8ec55;
-  --fontbody-dark: #456b96;
-  --bgwhite: #ffffff;
-  --fontwhite: #ffffff;
-  --lightpinkcolor: #f6cbe0;
-  --bgpink: #eaa2c5;
-  --linkhovercolor: #98b4d4;
-  --bgfooter: #0d2847;
-  --fontfooter: white;
-  --head-menu-bg: #0a1b69;
-  --darkbluefontcolor: #456b96;
-  --lightbluefontcolor: #c6d8ec;
-  --lightbluebg: #ecf5ff;
-  --darkpinkcolor: #be4e85;
-  --fontdarkpinkcolor: #be4e85;
+  --bgbody: #444444;
+  --fontbody-dark: #FFFFEE;
+  --bgwhite: #333333;
+  --fontwhite:#FFFFEE;
+  --lightpinkcolor: #999999;
+  --bgpink: #999999;
+  --linkhovercolor: #bbb3b8;
+  --bgfooter: #333333;
+  --fontfooter: #FFFFEE;
+  --head-menu-bg: #666666;
+  --darkbluefontcolor: #FFFFEE;
+  --lightbluefontcolor: #FFFFEE;
+  --lightbluebg: #555555;
+  --darkpinkcolor: #666666;
+  --fontdarkpinkcolor : #FFFFEE;
   --lightbrowncolor: #eafbcf;
-  --figcaptionbg: var(--primary_dark_color);
-  --figcaptioncolor: white;
-  --figcaptionbg1: var(--primary_dark_color);
-  --figcaptioncolor1: var(--primary_dark_color);
-  --figcaptionbg2: var(--primary_dark_color);
-  --figcaptioncolor2: white;
-  --figcaptionbg3: var(--primary_dark_color);
-  --figcaptioncolor3: white;
-  --figcaptionbg4: var(--bgbody);
-  --figcaptioncolor4: var(--primary_dark_color);
-  --input-border: #eaa2c5;
-  --border-general: #c6d8ec55;
-  --input-focus-bg: rgba(246, 203, 224, 0.3);
-  --input-focus-visible-border: #be4e85;
-  --rootnavigator: #4e85be;
-  --dropdown-header: #be4e85;
-  --dropdown-header-bg: #be4e85;
-  --dropdown-menu-bg: #f6cbe0;
-  --dropdown-border: #eaa2c5;
-  --dropdown-box-shadow: #be4e85;
-  --dropdown-item-hover: #eafbcf;
-  --dropdown-item-hover-bg: #be4e85;
-  --primary-dark-border: #66666633;
-  --news--bg: white;
-  --bhumibol-hospital-border: rgba(246, 203, 224, 0.7);
-  --filter-bg: none;
-  --list-linksite-bg: white;
-  --list-linksite-hover-bg: #eaa2c5;
-  --g-border-color: #eaa2c5;
-  --download-btn-bg: #456b96;
-  --download-btn: white;
-  --pagelink-active: #456b96;
-  --alert-bg: rgba(173, 200, 231, 0.95);
-  --alert-color: black;
+  --figcaptionbg: #444444;
+  --figcaptioncolor: #FFFFEE;
+  --figcaptionbg1: #444444;
+  --figcaptioncolor1: #FFFFEE;
+  --figcaptionbg2: #444444;
+  --figcaptioncolor2: #FFFFEE;
+  --figcaptionbg3: #444444;
+  --figcaptioncolor3: #FFFFEE;
+  --figcaptionbg4: #444444;
+  --figcaptioncolor4: #FFFFEE;
+  --input-border: #999999;
+  --border-general: #FFFFEE;
+  --input-focus-bg: #bbbbbb;
+  --input-focus-visible-border: #bbbbbb;
+  --rootnavigator: #FFFFEE;
+  --dropdown-header: #FFFFEE;
+  --dropdown-header-bg: #333333;
+  --dropdown-menu-bg: #333333;
+  --dropdown-border: #bbbbbb;
+  --dropdown-box-shadow: #666666;
+  --dropdown-item-hover: white;
+  --dropdown-item-hover-bg: #000000;
+  --primary-dark-border: #FFFFEE;
+  --news--bg: #333333;
+  --bhumibol-hospital-border: #bbbbbb;
+  --filter-bg: grayscale(0.8);
+  --list-linksite-bg: #666666;
+  --list-linksite-hover-bg: #999999;
+  --g-border-color: #bbbbbb;
+  --download-btn-bg: #000000;
+  --download-btn: #FFFFEE;
+  --pagelink-active: #000000;
+  --alert-bg: black;
+  --alert-color: #FFFFEE;
   --shadow-color: #333333;
   --toast-bg: rgba(173, 200, 231, 0.95);
   --toast-warn-bg: rgba(219, 179, 105, 0.95);
   --toast-danger-bg: rgba(240, 173, 173, 0.95);
   --toast-color: #153b66;
-  --btn-green-bg: #60a528;
-  --btn-red-bg: #fa0707;
+  --btn-green-bg: #333333;
   --btn-cancel-bg: #666666;
-  --primary_color: #98b4d4;
-  --primary_dark_color: #456b96;
-  --primary_light_color: #c6d8ec;
-  --secondary1_color: #eaa2c5;
-  --secondary1_dark_color: #be4e85;
-  --secondary1_light_color: #f6cbe0;
-  --secondary2_color: #d9f6aa;
-  --secondary2_dark_color: #a4d457;
-  --secondary2_light_color: #eafbcf;
-  --complement_dark_color: #47236d;
-  /* -complement_dark_color : #9b4dee; */
 }
 
 img {
-  filter: none;
-  -webkit-filter: none;
+  filter: grayscale(0.8);
+  -webkit-filter: grayscale(0.8);
 }
-
 .head-menu,
 .news-template4-firstnews,
-.news-template3-firstnews>div,
-.news-template3-othernews>div {
-  filter: none;
-  -webkit-filter: none;
+.news-template3-firstnews > div a > div:first-child,
+.news-template3-othernews > div a > div:first-child {
+  filter: grayscale(0.8);
+  -webkit-filter: grayscale(0.8);
 }
-
 .news-template4-headnews,
 .news-template3-headnews,
 .news-template2-headnews,
 .news-template1-headnews {
-  background-image: url(../images/line-background1.png) !important;
+  background-image: none!important;
 }
-
 #scrollBtn {
-  filter: none;
-  -webkit-filter: none;
+  filter: brightness(0) saturate(100%) invert(83%) sepia(99%) saturate(6639%) hue-rotate(358deg) brightness(106%) contrast(101%);
+  -webkit-filter: brightness(0) saturate(100%) invert(83%) sepia(99%) saturate(6639%) hue-rotate(358deg) brightness(106%) contrast(101%);
 }

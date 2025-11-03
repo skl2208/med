@@ -297,7 +297,7 @@ a.dropdown-item.dropdown-header:hover {
 }
 
 .head-image-section1 {
-  background-image: url("../images/logo1.png");
+  background-image: url("../images/logo1.png") ;
   background-position: left center;
   background-repeat: no-repeat;
   background-size: auto 130px;
