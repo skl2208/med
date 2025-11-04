@@ -225,7 +225,7 @@ if (basename($_SERVER["SCRIPT_FILENAME"]) == "shownewsdetail.php") {
                                 <a class="nav-link" href="linkbanner.php">LINK</a>
                             </li>
                             <li class="nav-item search-menu dropdown ">
-                                <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown7" role="button" data-bs-toggle="dropdown" aria-expanded="false"><img src="images/icon_search.png" style="height:20px;width:auto" alt="ค้นหา" title="ค้นหา"></a>
+                                <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown7" role="button" data-bs-toggle="dropdown" aria-expanded="false"><img src="images/icon_search.png" style="height:20px;width:auto;filter:grayscale(50%)" alt="ค้นหา" title="ค้นหา"></a>
                                 <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="navbarDropdown7">
                                     <li>
                                         <form class="d-flex" method="GET" action="searchresult.php">

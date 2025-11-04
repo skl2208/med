@@ -110,6 +110,12 @@ h4 {
 h5 {
   font-size: 1.2em;
 }
+img {
+  max-width: 100%;
+  filter:grayscale(0) !important;
+  -webkit-filter:grayscale(0) !important;
+} 
+
 input,
 select {
   border: 1px solid var(--g-border-color);
@@ -265,6 +271,11 @@ a.dropdown-item.dropdown-header:hover {
   height: 150px;
   background-image: url("../images/bg1.png");
   background-repeat: repeat-x;
+  filter: grayscale(50%);
+  -webkit-filter: grayscale(50%);
+  -moz-filter: grayscale(50%);
+  -ms-filter: grayscale(50%);
+  -o-filter: grayscale(50%);    
 }
 .head-menu::after {
   position: absolute;
@@ -626,12 +637,18 @@ a.dropdown-item.dropdown-header:hover {
   padding: 20px;
   font-family: Prompt-light;
   font-size: 0.85em;
+  filter: grayscale(50%);
+  -webkit-filter: grayscale(50%);
+  -moz-filter: grayscale(50%);
+  -ms-filter: grayscale(50%);
+  -o-filter: grayscale(50%);    
 }
 .footer-sect img {
   height: 30px;
   margin-left: 5px;
   margin-right: 5px;
   margin-bottom: 10px;
+
 }
 .showSmallNews {
   background-color: transparent;
