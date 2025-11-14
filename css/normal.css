@@ -905,7 +905,7 @@ a.dropdown-item.dropdown-header:hover {
 }
 .nav-section {
   position: absolute;
-  width: fit-content;
+  width: 830px;
   /* bottom: 8px; */
   bottom: 0px;
   left: 50%;

@@ -125,10 +125,10 @@ if (basename($_SERVER["SCRIPT_FILENAME"]) == "shownewsdetail.php") {
                     <div class="collapse navbar-collapse" id="navbarSupportedContent">
                         <ul class="navbar-nav me-auto mb-2 mb-lg-0">
                             <li class="nav-item">
-                                <a class="nav-link active" aria-current="page" href="index.php"><img src="images/logo_MED_white.png" style="height:20px;width:auto" title="หน้าแรก" alt="Home"></a>
+                                <a class="nav-link active" aria-current="page" href="index.php"><img src="images/logo_MED_white.png" style="height:20px;width:auto;" title="หน้าแรก" alt="Home"></a>
                             </li>
                             <li class="nav-item dropdown">
-                                <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown1" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                <a class="nav-link d opdown-toggle" href="#" id="navbarDropdown1" role="button" data-bs-toggle="dropdown" aria-expanded="false">
                                     หน่วยงาน
                                 </a>
                                 <ul class="dropdown-menu" aria-labelledby="navbarDropdown1">
